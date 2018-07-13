@@ -1,4 +1,8 @@
 # LitSat GDD
+A mobile game about a little, cartoony satellite, tasked with "exciting" missions ... in space ... space ... space ...
+
+## Player
+A box with thrusters in each corner and an expressive eye in the middle because why not.
 
 ## Tools
 Things the player can attach at each side. Tools have a weight to them that cause drag.
